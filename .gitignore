@@ -1,0 +1,36 @@
+.venv/
+__pycache__/
+dl/
+ex/
+inst/
+fw/
+fwx/
+res/
+pdf/
+re/ghidra_proj/
+re/*.log
+
+# firmware binaries: SinOne's, fetched on demand (tools/fetch_firmware.py)
+re/sclink_v340.bin
+re/sclinkpro_v145.bin
+
+# local-only bench/infra notes, never committed
+BENCH.local.md
+*.local.md
+
+# bench-only scratch probes (kept local)
+tools/probe_*.py
+
+# agent guide, local only (not part of the published repo)
+CLAUDE.md
+
+# chip reads, not part of the tool
+dumps/
+
+# RE artifacts regenerated locally (SinOne firmware derivatives) via tools/decompile.sh
+re/sclink_v340.c
+re/sclink_v340_r.c
+re/sclink_v340.dis
+re/sclinkpro_v145.*
+# PC-tool analysis (copy of SinOne exe + its decompile)
+re/pc/

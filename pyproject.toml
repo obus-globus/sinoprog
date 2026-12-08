@@ -1,0 +1,18 @@
+[project]
+name = "sinoprog"
+version = "0.1.0"
+description = "Raspberry Pi programmer for SinOne SC95F MCUs (2-wire cJTAG), ported from SC LINK firmware"
+requires-python = ">=3.10"
+# gpiod only installs on Linux (it's the libgpiod binding); the import is lazy, so --dry-run and the
+# emulator still work elsewhere.
+dependencies = ["gpiod>=2.0 ; sys_platform == 'linux'"]
+
+[dependency-groups]
+dev = ["unicorn>=2.0"]
+
+[project.scripts]
+sinoprog = "sinoprog.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
